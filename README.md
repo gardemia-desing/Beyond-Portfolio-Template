@@ -1,5 +1,7 @@
 # Beyond Portfolio Template
 
+![Beyond · Portfolio template  /  Vanilla JS](docs/cover.svg)
+
 [**Use this template →**](https://github.com/purnendu2318/Beyond-Portfolio-Template/generate) · [Live demo](https://purnendu2318.github.io/Beyond-Portfolio-Template/) · [MIT](LICENSE)
 
 A responsive personal site with six themes, project notes and a contact link. The demo uses a fictional developer. No résumé, third-party fonts, analytics, build tools or external API keys.
